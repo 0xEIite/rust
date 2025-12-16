@@ -1726,7 +1726,7 @@ components = {
 		api.Options[optionsettings.Name] = optionapi
 		
 		return optionapi
-	end,
+	end
 	TextList = function(optionsettings, children, api)
 		local optionapi = {
 			Type = 'TextList',
